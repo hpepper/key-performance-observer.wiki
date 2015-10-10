@@ -26,6 +26,8 @@
 
 == Context Model ==
 
+== Business Events ==
+
 == Business Use cases ==
 
 == Business scenarios ==

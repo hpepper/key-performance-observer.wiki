@@ -7,7 +7,27 @@
 ** File system
 ** Hypervisor?
 * Input
+** Key performance data
+*** CPU
+*** Network usage
+*** Storage throughput
+*** RAM load
+*** Hypervisor data?
 * Process
-** 
+** Get the timestamp
+** Get data from the kernel
+** Commit data to storage
 * Output
+** raw data and time stamps
+** 
 * Customer
+** fast store
+** Graphing tool (e.g. Graphite)
+
+## Context Model
+
+## Business Use cases
+
+## Business scenarios
+
+## Problem domains
